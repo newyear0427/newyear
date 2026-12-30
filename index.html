@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>New Year Surprise ❤️</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap');
+:root{--bg:#10091d;--panel:#1d1230;--pink:#f27aa6;--gold:#f4d2a0;--cream:#fff0e9;--muted:#b9a9c7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;color:#fff8f2;background:radial-gradient(ellipse at 50% 20%,#2c1743 0%,#160d27 45%,#0b0713 100%);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.42;background-image:radial-gradient(#fff 1px,transparent 1px),radial-gradient(#d9a5ff 1px,transparent 1px);background-size:83px 83px,127px 127px;background-position:10px 15px,49px 62px;z-index:0}
+main{position:relative;z-index:1}.screen{min-height:100svh;display:none;align-items:center;justify-content:center;padding:36px 20px;text-align:center;position:relative}.screen.active{display:flex;animation:appear .7s ease both}@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.wrap{width:min(680px,100%)}.eyebrow{display:inline-block;border:1px solid #8e6a8f;border-radius:99px;padding:8px 15px;color:var(--gold);font-size:11px;letter-spacing:2px;text-transform:uppercase;background:#2a1838aa}
+h1,h2,.script{font-family:'Playfair Display',serif;font-weight:500}h1{font-size:clamp(42px,9vw,76px);line-height:1.08;margin:22px 0 8px;color:#f7d2aa;font-style:italic;text-shadow:0 0 35px #e7a5b755}h2{font-size:clamp(32px,7vw,48px);font-style:italic;color:#f4c99e;margin:0 0 8px}.year{font-size:clamp(54px,12vw,88px);font-family:'Playfair Display',serif;color:#fff0dc;line-height:1.1}.subtitle{color:var(--muted);font-size:14px;line-height:1.8;max-width:440px;margin:16px auto 28px}
+.btn{border:1px solid #b08a9a;background:linear-gradient(135deg,#3a2446,#241631);color:#fff1e8;border-radius:99px;padding:13px 23px;font:500 13px 'DM Sans';cursor:pointer;box-shadow:0 8px 28px #0005;transition:.25s}.btn:hover{transform:translateY(-2px);border-color:var(--gold);box-shadow:0 10px 35px #e9a9bf22}.btn .arrow{color:var(--gold);margin-left:9px}
+.heartline{color:#e88ca8;font-size:18px;margin:8px}.road{height:240px;width:100%;position:relative;margin:22px auto 12px;max-width:440px}.road svg{width:100%;height:100%;overflow:visible}.roadpath{fill:none;stroke:#9d76a8;stroke-width:39;stroke-linecap:round}.roadcenter{fill:none;stroke:#f4d1bd;stroke-width:1.4;stroke-dasharray:8 10;opacity:.8}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:30px auto;max-width:570px}.polaroid{background:#fff0e7;padding:10px 10px 24px;border-radius:9px;box-shadow:0 12px 35px #0006;transform:rotate(-2deg);color:#7c4965}.polaroid:nth-child(2){transform:rotate(2deg);margin-top:16px}.polaroid:nth-child(3){transform:rotate(-1deg)}.photo{height:150px;background:linear-gradient(145deg,#523c58,#d29b8e);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:40px;overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover}.polaroid small{display:block;font-family:'Playfair Display';font-style:italic;margin-top:10px;font-size:14px}
+.upload{display:inline-block;margin:0 0 16px;color:#e9c5d6;font-size:12px;cursor:pointer}.upload input{display:none}
+.envelope{width:min(360px,85vw);height:220px;margin:36px auto;position:relative;cursor:pointer;filter:drop-shadow(0 20px 30px #0007);perspective:700px}.envbase{position:absolute;inset:0;background:#392452;border:1px solid #9772a4;border-radius:8px;clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}.flap{position:absolute;inset:0;background:#50336b;clip-path:polygon(0 0,100% 0,50% 62%);transform-origin:top;transition:transform .8s;z-index:2;border-radius:8px}.envheart{position:absolute;z-index:3;left:50%;top:52%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;background:#ed789c;border:2px solid #f8d4b0;display:grid;place-items:center;font-size:22px;box-shadow:0 0 25px #ff91b9}.envelope.open .flap{transform:rotateX(180deg)}.letter{display:none;background:var(--cream);color:#69435a;border-radius:18px;padding:28px;text-align:left;max-width:440px;margin:20px auto;box-shadow:0 15px 45px #0005;animation:appear .7s}.letter.show{display:block}.letter h3{font:italic 600 25px 'Playfair Display';color:#a34e75;margin:0 0 15px}.letter p{font-size:13px;line-height:1.85}.sign{border-top:1px solid #e5c9c9;padding-top:14px;text-align:right;font:italic 20px 'Playfair Display';color:#a34e75}
+.finalheart{font-size:clamp(120px,30vw,220px);line-height:1;color:#f28eae;filter:drop-shadow(0 0 22px #ee6c9d);animation:pulse 1.6s infinite}@keyframes pulse{50%{transform:scale(1.08);filter:drop-shadow(0 0 42px #ee6c9d)}}.spark{position:fixed;pointer-events:none;z-index:5;font-size:16px;animation:rise 3s linear forwards}@keyframes rise{to{transform:translateY(-100vh) rotate(360deg);opacity:0}}
+ .travelling-couple{paint-order:stroke;stroke:#f6c3d8;stroke-width:1.2px;filter:drop-shadow(0 3px 0 #6e3b70) drop-shadow(0 6px 3px #08040d) drop-shadow(0 0 12px #f5a8ca);transform-box:fill-box;transform-origin:center;animation:coupleBob .85s ease-in-out infinite alternate}
+@keyframes coupleBob{from{translate:0 -1px}to{translate:0 3px}}
+
+.hearts{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}.float{position:absolute;bottom:-50px;color:#a62a8d;opacity:.16;animation:float 15s linear infinite}@keyframes float{to{transform:translateY(-120vh) rotate(40deg);opacity:0}}
+.dots{display:flex;justify-content:center;gap:8px;margin:20px}.dots i{width:6px;height:6px;border-radius:50%;background:#73536f}.dots i.on{background:#f3c58e;box-shadow:0 0 8px #f3c58e}
+@media(max-width:520px){.cards{gap:8px}.polaroid{padding:7px 7px 17px}.photo{height:115px}.polaroid small{font-size:11px}.screen{padding:25px 18px}.road{height:200px}}
+</style>
+</head>
+<body>
+<div class="hearts" id="hearts"></div>
+<canvas id="fireworksCanvas" aria-hidden="true" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:8"></canvas>
+<main>
+<section class="screen active" id="s0"><div class="wrap">
+<div class="eyebrow">✧ A little journey together ✧</div>
+<h1>Our story keeps going...</h1><div class="road"><svg viewBox="0 0 440 240" preserveAspectRatio="none" aria-label="A couple travelling along a winding road from 2026 to 2027">
+<defs><path id="yearJourney" d="M64 204 C125 155 80 112 190 85 S295 52 365 30"/></defs>
+<path class="roadpath" d="M64 204 C125 155 80 112 190 85 S295 52 365 30"/>
+<path class="roadcenter" d="M64 204 C125 155 80 112 190 85 S295 52 365 30"/>
+<!-- 2026 entrance gate -->
+<g transform="translate(9 151)" filter="url(#gateGlow)">
+ <path d="M5 72V27Q5 2 30 2Q55 2 55 27V72" fill="none" stroke="#f3c78e" stroke-width="5"/>
+ <path d="M0 72H60M13 72V29Q13 10 30 10Q47 10 47 29V72" fill="none" stroke="#a879aa" stroke-width="2"/>
+ <text x="30" y="51" fill="#fff0dc" font-size="12" text-anchor="middle" font-family="Georgia">2026</text>
+</g>
+<!-- 2027 destination gate -->
+<g transform="translate(372 0)" filter="url(#gateGlow)">
+ <path d="M5 72V27Q5 2 30 2Q55 2 55 27V72" fill="none" stroke="#f3c78e" stroke-width="5"/>
+ <path d="M0 72H60M13 72V29Q13 10 30 10Q47 10 47 29V72" fill="none" stroke="#a879aa" stroke-width="2"/>
+ <text x="30" y="51" fill="#fff0dc" font-size="12" text-anchor="middle" font-family="Georgia">2027</text>
+</g>
+<defs><filter id="gateGlow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<!-- Layered couple emoji with depth/shadow for a dimensional effect -->
+<text font-size="31" text-anchor="middle" dominant-baseline="middle" class="travelling-couple">🧑🏻‍🤝‍🧑🏻
+<animateMotion dur="6s" repeatCount="indefinite" rotate="auto"><mpath href="#yearJourney"/></animateMotion>
+</text>
+<circle r="5" fill="#f7c4d6"><animateMotion dur="6s" repeatCount="indefinite"><mpath href="#yearJourney"/></animateMotion></circle>
+</svg></div>
+<div class="eyebrow">A journey into 2027&nbsp; ✧</div><p class="subtitle">Every little moment brought us here. Here's to all the memories still waiting for us.</p>
+<button class="btn" onclick="go(1)">Start our little surprise <span class="arrow">→</span></button>
+</div></section>
+<section class="screen" id="s1"><div class="wrap">
+<div class="eyebrow">✧ Welcome 2027 ✧</div><div id="wishFireworks" aria-hidden="true"></div><h1>Happy New Year</h1><div class="year">2027</div><h2 id="recipient">MUSKU</h2><div class="heartline">— ♥ —</div>
+<p class="subtitle">Thank you for making 2026 so soft, so bright, and unforgettable. Here's to every laugh waiting for us in 2027.</p>
+<button class="btn" onclick="go(2)">Continue <span class="arrow">→</span></button>
+</div></section>
+<section class="screen" id="s2"><div class="wrap">
+<h2>Cute Memories</h2><p class="subtitle">A few moments I never want to forget ♡</p>
+<div class="cards">
+<div class="polaroid"><div class="photo" id="p0"><img src="assets/memory_1.jpg" alt="Anurag and Musku memory 1"></div><small>Our little moments</small></div>
+<div class="polaroid"><div class="photo" id="p1"><img src="assets/memory_2.jpg" alt="Anurag and Musku memory 2"></div><small>Smiles & laughter</small></div>
+<div class="polaroid"><div class="photo" id="p2"><img src="assets/memory_3.jpg" alt="Anurag and Musku memory 3"></div><small>Always my favourite</small></div>
+</div>
+<label class="upload">＋ Add your photos <input type="file" accept="image/*" multiple onchange="addPhotos(event)"></label><div class="dots"><i class="on"></i><i></i><i></i></div>
+<br><button class="btn" onclick="go(3)">A letter for you <span class="arrow">→</span></button>
+</div></section>
+<section class="screen" id="s3"><div class="wrap">
+<h2>A Letter for You</h2><p class="subtitle">Tap the heart seal to open your letter ♡</p>
+<div class="envelope" id="env" onclick="openLetter()"><div class="envbase"></div><div class="flap"></div><div class="envheart">♥</div></div>
+<div class="letter" id="letter"><h3>My Dearest <span id="letterName">MUSKU</span>,</h3>
+<p>Bas itna kehna hai ki tum meri life ka bahut special hissa ho. Tumhare saath chhoti si baat bhi memory ban jaati hai, aur tumhari smile mera din better kar deti hai.</p>
+<p>Is 2027 mein meri wish hai ki tum hamesha khush raho, tumhare saare dreams poore hon, aur hum saath mein aur bhi beautiful memories banayein. Har situation mein ek doosre ka saath dete rahein.</p>
+<p>Thank you for being you. Happy New Year, my favourite person. ❤️</p>
+<div class="sign">With love, ANURAG ♡</div></div>
+<button class="btn" id="last" style="display:none" onclick="go(4)">One last surprise ✦</button>
+</div></section>
+<section class="screen" id="s4"><div class="wrap">
+<div class="finalheart">♡</div><h2>You're my favourite part of every year</h2><p class="subtitle">Whatever this new year brings, I hope we keep choosing each other, one little moment at a time.</p>
+<div class="eyebrow">Forever starts with today ✧</div><p style="margin-top:28px"><button class="btn" onclick="go(0)">Experience it again ↻</button></p>
+</div></section>
+</main>
+<audio id="romanticMusic" preload="auto" loop src="ishq_di_baajiyaan.mp3"></audio><button id="musicToggle" class="btn" style="position:fixed;right:16px;bottom:16px;z-index:10;padding:11px 16px;background:#2b1938eF">♫ Play lo-fi</button>
+<script>
+let current=0;function go(n){document.querySelectorAll('.screen').forEach(x=>x.classList.remove('active'));document.getElementById('s'+n).classList.add('active');current=n;window.scrollTo({top:0,behavior:'smooth'});if(n===1)wishFireworks();if(n===4)fireworks()}
+function wishFireworks(){const host=document.getElementById('wishFireworks');host.innerHTML='';host.style.cssText='position:absolute;inset:5% 0 25%;pointer-events:none;overflow:hidden';for(let i=0;i<9;i++){let b=document.createElement('span');b.className='firework-burst';b.style.left=(8+Math.random()*84)+'%';b.style.top=(8+Math.random()*70)+'%';b.style.color=['#f4c98f','#f38caf','#d7a7ef'][i%3];b.style.background='currentColor';b.style.animationDelay=(Math.random()*1.5)+'s';host.appendChild(b)}setTimeout(()=>{host.innerHTML=''},6500)}
+function openLetter(){document.getElementById('env').classList.add('open');setTimeout(()=>{document.getElementById('letter').classList.add('show');document.getElementById('last').style.display='inline-block'},450)}
+function addPhotos(e){[...e.target.files].slice(0,3).forEach((f,i)=>{let r=new FileReader();r.onload=()=>{let el=document.getElementById('p'+i);el.innerHTML='';let im=document.createElement('img');im.src=r.result;el.appendChild(im)};r.readAsDataURL(f)})}
+// Particle fireworks: rising rockets, bright flashes, gravity-driven sparks and fading trails.
+const fwCanvas=document.getElementById('fireworksCanvas'), fwCtx=fwCanvas.getContext('2d');
+let fwW=0,fwH=0,fwParticles=[],fwRockets=[],fwLoop=false,fwUntil=0;
+function fwResize(){const dpr=Math.min(window.devicePixelRatio||1,2);fwW=innerWidth;fwH=innerHeight;fwCanvas.width=fwW*dpr;fwCanvas.height=fwH*dpr;fwCtx.setTransform(dpr,0,0,dpr,0,0)}
+window.addEventListener('resize',fwResize);fwResize();
+function launchRocket(){const x=fwW*(.12+Math.random()*.76),targetY=fwH*(.15+Math.random()*.48);fwRockets.push({x,y:fwH+8,vx:(Math.random()-.5)*1.5,vy:- (8+Math.random()*3),targetY,hue:[38,325,275,195,48][Math.floor(Math.random()*5)],trail:[]})}
+function explode(x,y,hue){const count=95+Math.floor(Math.random()*65);for(let i=0;i<count;i++){const a=Math.random()*Math.PI*2,s=1.3+Math.random()*6.2;fwParticles.push({x,y,px:x,py:y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,life:55+Math.random()*40,max:95,size:.8+Math.random()*2.1,hue:hue+(Math.random()*24-12),spark:Math.random()>.7})}}
+function drawFireworks(now){fwCtx.clearRect(0,0,fwW,fwH);
+ fwRockets=fwRockets.filter(r=>r.y>r.targetY);for(const r of fwRockets){r.trail.push({x:r.x,y:r.y});if(r.trail.length>7)r.trail.shift();r.trail.forEach((t,i)=>{fwCtx.fillStyle=`hsla(${r.hue},100%,75%,${i/r.trail.length*.45})`;fwCtx.beginPath();fwCtx.arc(t.x,t.y,1.5,0,Math.PI*2);fwCtx.fill()});r.x+=r.vx;r.y+=r.vy;r.vy+=.035;fwCtx.fillStyle='#fff';fwCtx.shadowBlur=14;fwCtx.shadowColor=`hsl(${r.hue},100%,70%)`;fwCtx.beginPath();fwCtx.arc(r.x,r.y,2.4,0,Math.PI*2);fwCtx.fill();fwCtx.shadowBlur=0;if(r.y<=r.targetY){explode(r.x,r.y,r.hue);r.y=-1}}
+ fwParticles=fwParticles.filter(p=>p.life>0);for(const p of fwParticles){p.px=p.x;p.py=p.y;p.x+=p.vx;p.y+=p.vy;p.vx*=.986;p.vy=p.vy*.986+.055;p.life--;const alpha=Math.max(0,p.life/p.max);fwCtx.strokeStyle=`hsla(${p.hue},100%,${p.spark?85:65}%,${alpha})`;fwCtx.lineWidth=p.size;fwCtx.shadowBlur= p.spark?10:5;fwCtx.shadowColor=`hsl(${p.hue},100%,65%)`;fwCtx.beginPath();fwCtx.moveTo(p.px,p.py);fwCtx.lineTo(p.x,p.y);fwCtx.stroke();fwCtx.shadowBlur=0}
+ if(now<fwUntil||fwParticles.length||fwRockets.length){if(now<fwUntil&&Math.random()<.065)launchRocket();requestAnimationFrame(drawFireworks)}else{fwLoop=false;fwCtx.clearRect(0,0,fwW,fwH)}}
+function fireworks(duration=6500){fwUntil=performance.now()+duration;if(!fwLoop){fwLoop=true;launchRocket();launchRocket();requestAnimationFrame(drawFireworks)}}
+function wishFireworks(){fireworks(8500)}
+for(let i=0;i<14;i++){let e=document.createElement('span');e.className='float';e.textContent='♥';e.style.left=Math.random()*100+'%';e.style.fontSize=(15+Math.random()*35)+'px';e.style.animationDelay=(-Math.random()*15)+'s';e.style.animationDuration=(12+Math.random()*12)+'s';document.getElementById('hearts').appendChild(e)}
+ 
+// Original romantic lo-fi track. Browsers may block audible autoplay;
+// attempt it on load, then start at the first visitor gesture if blocked.
+const romanticMusic=document.getElementById('romanticMusic');
+const musicButton=document.getElementById('musicToggle');
+let musicOn=false;
+async function startMusic(){
+  try{
+    romanticMusic.volume=0.42;
+    await romanticMusic.play();
+    musicOn=true;
+    musicButton.textContent='♫ Pause music';
+    return true;
+  }catch(err){
+    musicButton.textContent='♫ Tap to play lo-fi';
+    return false;
+  }
+}
+function pauseMusic(){
+  romanticMusic.pause();
+  musicOn=false;
+  musicButton.textContent='♫ Play lo-fi';
+}
+musicButton.addEventListener('click',()=>musicOn?pauseMusic():startMusic());
+window.addEventListener('load',()=>{startMusic()},{once:true});
+function startAfterGesture(event){
+  if(!musicOn && !musicButton.contains(event.target)){
+    startMusic();
+    window.removeEventListener('pointerdown',startAfterGesture);
+    window.removeEventListener('keydown',startAfterGesture);
+  }
+}
+window.addEventListener('pointerdown',startAfterGesture,{passive:true});
+window.addEventListener('keydown',startAfterGesture);
+// Personalize the recipient by changing this one value.
+const specialPerson='MUSKU';
+document.getElementById('recipient').textContent=specialPerson;
+document.getElementById('letterName').textContent='MUSKU';
+</script>
+</body></html>
